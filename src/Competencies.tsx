@@ -51,7 +51,7 @@ export default function Competencies() {
             <div className="column">
                 <ul>
                     <li>Career Management (self and others)</li>
-                    <li>Straightfowardness/Composure</li>
+                    <li>Straightforwardness/Composure</li>
                     <li>Holding Effective Meetings</li>
                     <li>Engaging in Healthy Conflict</li>
                     <li>Succession Planning</li>
